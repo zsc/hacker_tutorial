@@ -1,8 +1,12 @@
 （交流可以用英文，所有文档中文，保留这句）
 
 ## 项目目标
-编写一份如何成为顶级 hacker 的中文教程markdown，要包含大量的习题和参考答案（答案默认折叠）。
+编写一份如何成为顶级 hacker 的个人成长修炼方法的中文教程markdown，要包含大量的习题和参考答案（答案默认折叠）。
+包括 Zen of personal growth/development
+hacker 包括 Albert Einstein, John von Neumann, Richard Feynman, Paul Dirac, 钱学森
 hacker 包括 Linux Torvalds, Fabrice Bellard, John Carmack
+第一部分先分类总结这些人的一些特质，然后描述一些他们的一些有助于个人成功与平衡的习惯、方法、思维模式
+第二部分可以选取有代表性人物，按第一部分的框架进行分析
 文件组织是 index.md + chapter1.md + ...
 不写代码。
 提供 rule-of-thumb。
